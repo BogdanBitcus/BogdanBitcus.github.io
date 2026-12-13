@@ -1,1 +1,1 @@
-google.com, pub-ВАШ_ID_ВИДАВЦЯ, DIRECT, f08c47fec0942fa0
+google.com, pub-1844057544227174, DIRECT, f08c47fec0942fa0
